@@ -10,9 +10,9 @@ __pycache__/
 uv.lock
 
 # Local environment / secrets
-.env
 .DS_Store
 
 # IDE
-.vscode
 *.code-workspace
+config.bat
+node_modules
